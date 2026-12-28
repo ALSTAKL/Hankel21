@@ -1,0 +1,9 @@
+Replaying sweep using 10 threads
+sweep: 1,491,755,460 visited, 109 terminal candidates
+Replaying gram using 10 threads
+gram: 13,043,356,076 visited, 312 terminal candidates
+Central masks by number of zeros: {0: 1, 1: 21, 2: 27} words: 38273024
+Gram accounting: 36,472,996,377,170,786,091 excluded + 312 leaves = 36,472,996,377,170,786,403
+Signed extrema and runners-up: [(-41248865910784, 84), (-39986145525760, 72), (39986145525760, 72), (41248865910784, 84)]
+PASS: logs, integer bounds, coverage accounting, determinants, family and counts.
+Full search rerun in this invocation: sweep, gram
