@@ -6,7 +6,11 @@
 
 A computer-assisted mathematical proof for the Hankel21 problem, including the manuscript, source code, and reproducible verification.
 
-## 结果
+## 22–24 阶扩展研究
+
+[结果与证明说明](orders-22-24/README.md) · [1,688 个取等矩阵](orders-22-24/levels.tsv) · [复核代码](orders-22-24/verify.py)
+
+## 21 阶结果
 
 按零起始下标令 H[i,j] = w[i+j]，其中 w 是由 −1、0、1 组成的长度 41 的序列。
 下表每个计数都保留全部对称情形。所有 312 个序列均收录于 extrema.tsv。
