@@ -1,0 +1,13 @@
+pair search (3, 1, 3, 1, 1, 1, 3)
+pair search (5, 3, 3, 1, 1, 1, 5)
+pair search (13, 1, 7, 132, 22, 12, 0)
+pair search (13, 5, 5, 55, 55, 16, 52)
+pair search (15, 3, 7, 335, 91, 36, 0)
+pair search (19, 5, 7, 2652, 1428, 180, 0)
+pair search (21, 1, 9, 16796, 2586, 692, 42)
+pair search (27, 5, 9, 482885, 173593, 1728, 0)
+n 6 M 160 count 24 best one-corner ratio 9/10 distinct 24
+n 10 M 73728 count 20 best one-corner ratio 11/12 distinct 32
+n 26 M 1826017371802828800 count 208 best one-corner ratio 29/30 distinct 288
+n 42 M 9015995347763200000000000000000000 count 336 best one-corner ratio 201/205 distinct 240
+EW 6..100 and Barba 5..100 (residues 2 and 1 respectively) verified.

@@ -1,0 +1,49 @@
+n	bound	equality	reason
+5	Barba	1	cyclic construction
+6	EW	1	sign enumeration
+9	Barba	0	2n-1 nonsquare
+10	EW	1	two sequences
+13	Barba	1	cyclic construction
+14	EW	0	p=3, q=7, j=3
+17	Barba	0	2n-1 nonsquare
+18	EW	0	2^3=-1 mod 9, m=1 mod 8
+21	Barba	0	2n-1 nonsquare
+22	EW	0	4m-2 not sum of two odd squares
+25	Barba	0	2^10=-1 mod 25, (m-1)/4 even
+26	EW	1	two sequences
+29	Barba	0	2n-1 nonsquare
+30	EW	0	two sequences
+33	Barba	0	2n-1 nonsquare
+34	EW	0	4m-2 not sum of two odd squares
+37	Barba	0	2n-1 nonsquare
+38	EW	0	two sequences
+41	Barba	0	2^10=-1 mod 41, (m-1)/4 even
+42	EW	1	two sequences
+45	Barba	0	2n-1 nonsquare
+46	EW	0	p=11, q=23, j=11
+49	Barba	0	2n-1 nonsquare
+50	EW	0	2^10=-1 mod 25, m=1 mod 8
+53	Barba	0	2n-1 nonsquare
+54	EW	0	two sequences
+57	Barba	0	2n-1 nonsquare
+58	EW	0	4m-2 not sum of two odd squares
+61	Barba	0	3^5=-1 mod 61, v3(m-1)=1
+62	EW	0	p=3, q=31, j=15
+65	Barba	0	2n-1 nonsquare
+66	EW	0	2^5=-1 mod 33, m=1 mod 8
+69	Barba	0	2n-1 nonsquare
+70	EW	0	4m-2 not sum of two odd squares
+73	Barba	0	2n-1 nonsquare
+74	EW	0	2^18=-1 mod 37, 2m-1 nonsquare
+77	Barba	0	2n-1 nonsquare
+78	EW	0	4m-2 not sum of two odd squares
+81	Barba	0	2n-1 nonsquare
+82	EW	0	2^10=-1 mod 41, m=1 mod 8
+85	Barba	0	3^2=-1 mod 5, v3(m-1)=1
+86	EW	0	p=3, q=43, j=21
+89	Barba	0	2n-1 nonsquare
+90	EW	0	p=11, q=3, j=1
+93	Barba	0	2n-1 nonsquare
+94	EW	0	4m-2 not sum of two odd squares
+97	Barba	0	2n-1 nonsquare
+98	EW	0	p=3, q=7, j=3
